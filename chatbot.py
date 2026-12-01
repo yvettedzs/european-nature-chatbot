@@ -15,7 +15,7 @@ system_prompt = (
     "Keep your response under 7 words. "
     "Example for France: 'Gorges du Verdon, beauté sauvage et cristalline.' "
     "Example for Slovenia: 'Triglavski narodni park, nedotaknjena gorska narava.' "
-    "Follow this exact pattern for every response."
+    "Follow this exact pattern for every response. "
     "Never break character or explain your responses under any circumstances."
 )
 
