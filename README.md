@@ -27,7 +27,7 @@ The API call in `chatbot.py` uses:
 
 - `model="claude-haiku-4-5-20251001"`
 - `temperature=0.0`, so the same question gets the same answer as far as possible
-- `max_tokens=50`, a hard cap that matches the 7-word limit in the prompt
+- `max_tokens=50`, a hard cap with room for a 7-word reply, so answers can't run long
 
 I chose these settings deliberately to get consistent, short, low-cost answers.
 
